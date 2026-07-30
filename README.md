@@ -1,108 +1,204 @@
-# AI-Based Cancer Gene Pattern Identification System
+# 🧬 AI Cancer Prediction Platform
 
-## Project Overview
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Flask](https://img.shields.io/badge/Flask-Web_App-black?logo=flask)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-This project is a Machine Learning based web application that predicts cancer using gene pattern related medical features.
+> A Flask-based Machine Learning web application for predicting Breast and Lung Cancer using Random Forest Classifier.
 
-The system supports:
-- Breast Cancer Prediction
-- Lung Cancer Prediction
-
-The application uses:
-- Python
-- Flask
-- Machine Learning
-- Random Forest Algorithm
-- HTML/CSS
+An AI-powered web application that predicts the likelihood of **Breast Cancer** and **Lung Cancer** using Machine Learning models built with **Random Forest Classifier** and deployed using **Flask**.
 
 ---
 
-## Features
+## 📌 Project Overview
 
-- Multi-cancer prediction system
-- AI-based prediction
-- Confidence percentage display
-- User-friendly web interface
-- Dynamic cancer selection
-- Real-time prediction
+The **AI Cancer Prediction Platform** is a Machine Learning-based healthcare application developed to demonstrate the practical use of Artificial Intelligence in disease prediction.
+
+The platform allows users to enter selected medical parameters through a simple web interface and instantly receive an AI-generated prediction along with the confidence score of the model.
+
+This project combines **Machine Learning**, **Flask**, and **Web Development** to provide an interactive prediction platform for educational purposes.
 
 ---
 
-## Technologies Used
+## ✨ Features
 
+- 🩺 Breast Cancer Prediction
+- 🫁 Lung Cancer Prediction
+- 🤖 AI-based prediction using Random Forest Classifier
+- 📊 Confidence percentage display
+- 🌐 User-friendly web interface
+- 📚 Cancer Information page
+- ⚠ Symptoms page
+- 💊 Treatments page
+- 🏥 Hospitals information page
+- ❤️ Patient Resources section
+- ⚡ Real-time prediction using trained ML models
+
+---
+
+## 🛠 Technologies Used
+
+### Programming Language
 - Python
-- Flask
+
+### Machine Learning
 - Scikit-learn
+- Random Forest Classifier
+
+### Web Framework
+- Flask
+
+### Libraries
 - Pandas
+- Joblib
+
+### Frontend
 - HTML
 - CSS
 
+### Development Environment
+- Visual Studio Code
+
 ---
 
-## Machine Learning Models
+## 📊 Model Performance
+
+| Model | Algorithm | Accuracy |
+|--------|-----------|----------|
+| Breast Cancer | Random Forest Classifier | **96.49%** |
+| Lung Cancer | Random Forest Classifier | **91.66%** |
+
+---
+
+## 🤖 Machine Learning Models
 
 ### Breast Cancer Model
-Dataset:
+
+**Dataset**
 - Breast Cancer Wisconsin Dataset
 
-Algorithm:
-- Random Forest Classifier
-
-### Lung Cancer Model
-Dataset:
-- Lung Cancer Dataset
-
-Algorithm:
+**Algorithm**
 - Random Forest Classifier
 
 ---
 
-## Project Structure
+### Lung Cancer Model
+
+**Dataset**
+- Lung Cancer Dataset
+
+**Algorithm**
+- Random Forest Classifier
+
+---
+
+## 📂 Project Structure
 
 ```text
-CancerGeneIdentifier
+AI-Cancer-Prediction-Platform
 │
-├── dataset
-│
-├── model
-│
-├── static
-│
-├── templates
-│
+├── dataset/
+├── model/
+├── screenshots/
+├── static/
+├── templates/
 ├── app.py
 ├── train_model.py
 ├── train_lung_model.py
-└── README.md
+├── requirements.txt
+├── .gitignore
+├── README.md
+└── LICENSE
 ```
 
-## How to Run
+---
 
-1. Install required libraries
+## ⚙ Installation
+
+Clone the repository
 
 ```bash
-pip install flask pandas numpy scikit-learn matplotlib seaborn joblib
+git clone https://github.com/DasariAnjali1504/AI-Cancer-Prediction-Platform.git
 ```
 
-2. Run the application
+Install the required libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application
 
 ```bash
 python app.py
 ```
 
-3. Open browser
+Open your browser
 
 ```text
 http://127.0.0.1:5000
 ```
 
-## Future Improvements
+---
 
-- More cancer type support
-- Better UI design
-- Real medical datasets
+## 📸 Application Preview
+
+### 🏠 Home Page
+Displays the landing page with navigation and project introduction.
+
+![Home](screenshots/home.png)
+
+---
+
+### 🔍 Prediction Page
+Allows users to select the cancer type and enter medical parameters.
+
+![Prediction](screenshots/prediction.png)
+
+---
+
+### 📊 Prediction Result
+Shows the AI prediction along with the confidence score.
+
+![Result](screenshots/result.png)
+
+---
+
+### 📚 Cancer Information
+Provides educational information about cancer, risk factors, and early detection.
+
+![Cancer Information](screenshots/cancer_info.png)
+
+---
+
+## 🔮 Future Improvements
+
+- Support additional cancer types
+- Improve UI/UX
 - Deep Learning integration
 - Cloud deployment
+- User Authentication
+- Doctor Dashboard
+- Database Integration
+- Medical Report Generation
+- Explainable AI (XAI) predictions
 
-## Author
-Developed as a Machine Learning and Bioinformatics Project.
+---
+
+## 👩‍💻 Author
+
+**Dasari Anjali**
+
+Bachelor of Engineering (B.E.)
+
+Artificial Intelligence & Machine Learning
+
+Ballari Institute of Technology & Management
+
+This project was developed as an academic Machine Learning project demonstrating AI applications in healthcare.
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
