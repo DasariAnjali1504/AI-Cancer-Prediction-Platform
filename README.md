@@ -172,6 +172,14 @@ Provides educational information about cancer, risk factors, and early detection
 
 ---
 
+### 💊 Treatments Page
+
+Provides information about common cancer treatment approaches and treatment options for educational purposes.
+
+![Treatments](screenshots/treatments.png)
+
+---
+
 ## 🔮 Future Improvements
 
 - Support additional cancer types
